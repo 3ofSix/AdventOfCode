@@ -1,0 +1,3 @@
+/target
+# AoC asks that puzzle inputs are not shared; examples are fine to commit
+inputs/*/input.txt
