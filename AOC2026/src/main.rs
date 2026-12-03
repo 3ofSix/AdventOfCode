@@ -54,6 +54,8 @@ fn pick_kind(part: u8) -> Option<Kind> {
 }
 
 fn main() {
+    // clear the screen (works on Windows, Linux, and macOS)
+    print!("\x1B[2J\x1B[1;1H");
     let days = days::all();
     println!("Advent of Code 2026");
 

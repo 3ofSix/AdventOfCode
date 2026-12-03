@@ -65,4 +65,4 @@ mod tests {
     fn part2_example() {
         assert_eq!(Day02.part2(EXAMPLE), "");
     }
-}
+}   
